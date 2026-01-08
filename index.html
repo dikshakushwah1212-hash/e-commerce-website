@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<head>
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>MyShop</h1>
+  <div class="cart">
+    🛒 Cart: <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="products">
+  <div class="product">
+    <img src="purse.jpg">
+    <h3>Purse</h3>
+    <p>₹449</p>
+    <button onclick="addToCart(449)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="jeans.jpg">
+    <h3>Jeans</h3>
+    <p>₹899</p>
+    <button onclick="addToCart(899)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="tshirt.jpg">
+    <h3>T-Shirt</h3>
+    <p>₹500</p>
+    <button onclick="addToCart(500)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="shoes.jpg">
+    <h3>Shoes</h3>
+    <p>₹1500</p>
+    <button onclick="addToCart(1500)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="watch.jpg">
+    <h3>Watch</h3>
+    <p>₹2000</p>
+    <button onclick="addToCart(2000)">Add to Cart</button>
+  </div>
+
+</section>
+
+<section class="cart-section">
+  <h2>Cart Total</h2>
+  <p>Total Items: <span id="items">0</span></p>
+  <p>Total Price: ₹<span id="total">0</span></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
